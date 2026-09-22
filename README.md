@@ -13,7 +13,7 @@
 ---
 
 ## 🚀 About
--** Founder of CODING GURUKUL**
+-** SDE Intern @Coding Gurukul*
 - ** SDE Intern @ Grass Solution Pvt Ltd. (Jaipur, Rajasthan)**
 - 💼 ** EX SDE Intern @Amigo India (Lucknow , UttarPradesh) || Ex SDE Intern @ ECera Systems (Remote, USA)**
 - 🔐 Ex **Cybersecurity Intern @ CyberGyan**
