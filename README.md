@@ -13,9 +13,9 @@
 ---
 
 ## 🚀 About
--** SDE Intern @Coding Gurukul*
-- ** SDE Intern @ Grass Solution Pvt Ltd. (Jaipur, Rajasthan)**
-- 💼 ** EX SDE Intern @Amigo India (Lucknow , UttarPradesh) || Ex SDE Intern @ ECera Systems (Remote, USA)**
+-** Technical Lead @Coding Gurukul*
+- ** SDE  @ Grass Solution Pvt Ltd. (Jaipur, Rajasthan)**
+- 💼 ** EX SDE  @Amigo India (Lucknow , UttarPradesh) || Ex SDE Intern @ ECera Systems (Remote, USA)**
 - 🔐 Ex **Cybersecurity Intern @ CyberGyan**
 - 🧠 Strong in **DSA + Problem Solving**
 - 💡 Interests: **Backend | Full-Stack | AI/NLP**
@@ -39,13 +39,13 @@
 
 ## 🔗 Coding Profiles
 <p align="left">
-  <a href="https://codeforces.com/profile/shalikaritu" target="_blank">
+  <a href="https://codeforces.com/profile/" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-Profile-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
   <a href="https://www.codechef.com/users/shalikaritu" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-Profile-5b4638?style=for-the-badge&logo=codechef&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/u/surgexcode" target="_blank">
+  <a href="https://leetcode.com/u/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Profile-000000?style=for-the-badge&logo=leetcode&logoColor=yellow"/>
   </a>
 </p>
